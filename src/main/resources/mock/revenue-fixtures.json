@@ -528,7 +528,6 @@
     ],
     "sourceReference": "TN-REVENUE-API/PATTA/KAR/4601"
   },
-
   "PERUNGUDI|501|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1201",
@@ -551,7 +550,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|502|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1202",
@@ -574,7 +572,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|503|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1203",
@@ -597,7 +594,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|504|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1204",
@@ -626,7 +622,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|505|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1205",
@@ -649,7 +644,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|506|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1206",
@@ -672,7 +666,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|507|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1207",
@@ -695,7 +688,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|508|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1208",
@@ -718,7 +710,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|509|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1209",
@@ -741,7 +732,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|510|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1210",
@@ -770,7 +760,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|601|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1301",
@@ -793,7 +782,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|602|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1302",
@@ -822,7 +810,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|603|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1303",
@@ -845,7 +832,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|604|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1304",
@@ -868,7 +854,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|605|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1305",
@@ -891,7 +876,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|606|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1306",
@@ -914,7 +898,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|607|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1307",
@@ -937,7 +920,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|608|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1308",
@@ -960,7 +942,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|609|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1309",
@@ -983,7 +964,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|610|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1310",
@@ -1006,7 +986,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|611|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1311",
@@ -1029,7 +1008,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|612|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1312",
@@ -1052,7 +1030,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|613|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1313",
@@ -1075,7 +1052,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|614|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1314",
@@ -1104,7 +1080,6 @@
     "district": "CHN",
     "taluk": "SHOL"
   },
-
   "PERUNGUDI|615|1": {
     "responseStatus": "FOUND",
     "recordNumber": "PATTA-PER-1315",
@@ -1253,7 +1228,8 @@
         "relationType": null,
         "relatedPersonName": null,
         "sharePct": null
-      }, {
+      },
+      {
         "name": "Ramesh Kumar",
         "relationType": null,
         "relatedPersonName": null,
@@ -1698,7 +1674,8 @@
         "relationType": null,
         "relatedPersonName": null,
         "sharePct": null
-      }, {
+      },
+      {
         "name": "Mohan Raj",
         "relationType": null,
         "relatedPersonName": null,
@@ -1725,7 +1702,8 @@
         "relationType": null,
         "relatedPersonName": null,
         "sharePct": null
-      }, {
+      },
+      {
         "name": "Nisha K",
         "relationType": null,
         "relatedPersonName": null,
@@ -1752,7 +1730,8 @@
         "relationType": null,
         "relatedPersonName": null,
         "sharePct": null
-      }, {
+      },
+      {
         "name": "Pradeep S",
         "relationType": null,
         "relatedPersonName": null,
@@ -1779,7 +1758,8 @@
         "relationType": null,
         "relatedPersonName": null,
         "sharePct": null
-      }, {
+      },
+      {
         "name": "Rani M",
         "relationType": null,
         "relatedPersonName": null,
@@ -2117,6 +2097,2326 @@
       }
     ],
     "sourceReference": "TN-REVENUE-API/PATTA/PER/1709",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|901|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1901",
+    "village": "PERUNGUDI",
+    "surveyNo": "901",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Murugan Sundaram",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1901",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|902|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1902",
+    "village": "PERUNGUDI",
+    "surveyNo": "902",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 220,
+    "extentUnit": "SQ_M",
+    "owners": [
+      {
+        "name": "Selvi Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1902",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|903|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1903",
+    "village": "PERUNGUDI",
+    "surveyNo": "903",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 5,
+    "extentUnit": "CENT",
+    "owners": [
+      {
+        "name": "Raghavan Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1903",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|904|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1904",
+    "village": "PERUNGUDI",
+    "surveyNo": "904",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 1,
+    "extentUnit": "ACRE",
+    "owners": [
+      {
+        "name": "Kalyani Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1904",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|905|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1905",
+    "village": "PERUNGUDI",
+    "surveyNo": "905",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 1,
+    "extentUnit": "HECTARE",
+    "owners": [
+      {
+        "name": "Senthil Subramanian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1905",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|906|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1906",
+    "village": "PERUNGUDI",
+    "surveyNo": "906",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Meenakshi Ramasamy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1906",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|907|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1907",
+    "village": "PERUNGUDI",
+    "surveyNo": "907",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 220,
+    "extentUnit": "SQ_M",
+    "owners": [
+      {
+        "name": "Balaji Venkatesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1907",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|908|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1908",
+    "village": "PERUNGUDI",
+    "surveyNo": "908",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 5,
+    "extentUnit": "CENT",
+    "owners": [
+      {
+        "name": "Revathi Ganesan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1908",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|909|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1909",
+    "village": "PERUNGUDI",
+    "surveyNo": "909",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 1,
+    "extentUnit": "ACRE",
+    "owners": [
+      {
+        "name": "Prakash Pandian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1909",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|910|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1910",
+    "village": "PERUNGUDI",
+    "surveyNo": "910",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 1,
+    "extentUnit": "HECTARE",
+    "owners": [
+      {
+        "name": "Valli Chettiar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1910",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|911|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1911",
+    "village": "PERUNGUDI",
+    "surveyNo": "911",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Saravanan Iyer",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1911",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|912|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1912",
+    "village": "PERUNGUDI",
+    "surveyNo": "912",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 220,
+    "extentUnit": "SQ_M",
+    "owners": [
+      {
+        "name": "Anitha Naidu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1912",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|913|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1913",
+    "village": "PERUNGUDI",
+    "surveyNo": "913",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 5,
+    "extentUnit": "CENT",
+    "owners": [
+      {
+        "name": "Karthikeyan Mudaliar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1913",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|914|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1914",
+    "village": "PERUNGUDI",
+    "surveyNo": "914",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 1,
+    "extentUnit": "ACRE",
+    "owners": [
+      {
+        "name": "Bhavani Devar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1914",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|915|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1915",
+    "village": "PERUNGUDI",
+    "surveyNo": "915",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 1,
+    "extentUnit": "HECTARE",
+    "owners": [
+      {
+        "name": "Dinesh Gounder",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1915",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|916|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1916",
+    "village": "PERUNGUDI",
+    "surveyNo": "916",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Geetha Nadar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1916",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|917|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1917",
+    "village": "PERUNGUDI",
+    "surveyNo": "917",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Elango Bala",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1917",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|918|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1918",
+    "village": "PERUNGUDI",
+    "surveyNo": "918",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Hema Srinivasan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1918",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|919|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1919",
+    "village": "PERUNGUDI",
+    "surveyNo": "919",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Jagadish Thiagarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1919",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|920|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1920",
+    "village": "PERUNGUDI",
+    "surveyNo": "920",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Indira Rajendran",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1920",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|921|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1921",
+    "village": "PERUNGUDI",
+    "surveyNo": "921",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kumanan Sundaram",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1921",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|922|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1922",
+    "village": "PERUNGUDI",
+    "surveyNo": "922",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Janaki Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1922",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|923|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1923",
+    "village": "PERUNGUDI",
+    "surveyNo": "923",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Logesh Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1923",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|924|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1924",
+    "village": "PERUNGUDI",
+    "surveyNo": "924",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kamala Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1924",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|925|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1925",
+    "village": "PERUNGUDI",
+    "surveyNo": "925",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Madhavan Subramanian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1925",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|926|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1926",
+    "village": "PERUNGUDI",
+    "surveyNo": "926",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Murugan Ramasamy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1926",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|927|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1927",
+    "village": "PERUNGUDI",
+    "surveyNo": "927",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Selvi Venkatesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1927",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|928|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1928",
+    "village": "PERUNGUDI",
+    "surveyNo": "928",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Raghavan Ganesan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1928",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|929|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1929",
+    "village": "PERUNGUDI",
+    "surveyNo": "929",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kalyani Pandian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1929",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|930|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1930",
+    "village": "PERUNGUDI",
+    "surveyNo": "930",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Senthil Chettiar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1930",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|931|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1931",
+    "village": "PERUNGUDI",
+    "surveyNo": "931",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Meenakshi Iyer",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1931",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|932|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1932",
+    "village": "PERUNGUDI",
+    "surveyNo": "932",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Balaji Naidu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1932",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|933|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1933",
+    "village": "PERUNGUDI",
+    "surveyNo": "933",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Revathi Mudaliar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1933",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|934|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1934",
+    "village": "PERUNGUDI",
+    "surveyNo": "934",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Prakash Devar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1934",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|935|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1935",
+    "village": "PERUNGUDI",
+    "surveyNo": "935",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Valli Gounder",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1935",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|936|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1936",
+    "village": "PERUNGUDI",
+    "surveyNo": "936",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Saravanan Nadar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1936",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|937|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1937",
+    "village": "PERUNGUDI",
+    "surveyNo": "937",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Anitha Bala",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1937",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|938|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1938",
+    "village": "PERUNGUDI",
+    "surveyNo": "938",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Karthikeyan Srinivasan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1938",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|939|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1939",
+    "village": "PERUNGUDI",
+    "surveyNo": "939",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Bhavani Thiagarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1939",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|940|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1940",
+    "village": "PERUNGUDI",
+    "surveyNo": "940",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Dinesh Rajendran",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1940",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|941|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1941",
+    "village": "PERUNGUDI",
+    "surveyNo": "941",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Geetha Sundaram",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1941",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|942|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1942",
+    "village": "PERUNGUDI",
+    "surveyNo": "942",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Elango Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1942",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|943|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1943",
+    "village": "PERUNGUDI",
+    "surveyNo": "943",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Hema Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1943",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|944|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1944",
+    "village": "PERUNGUDI",
+    "surveyNo": "944",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Jagadish Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1944",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|945|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1945",
+    "village": "PERUNGUDI",
+    "surveyNo": "945",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Indira Subramanian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1945",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|946|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1946",
+    "village": "PERUNGUDI",
+    "surveyNo": "946",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kumanan Ramasamy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Ashwin Rao",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1946",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|947|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1947",
+    "village": "PERUNGUDI",
+    "surveyNo": "947",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Janaki Venkatesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Chitra Varma",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1947",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|948|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1948",
+    "village": "PERUNGUDI",
+    "surveyNo": "948",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Logesh Ganesan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Gokul Shetty",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1948",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|949|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1949",
+    "village": "PERUNGUDI",
+    "surveyNo": "949",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kamala Pandian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Ishwarya Menon",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1949",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|950|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1950",
+    "village": "PERUNGUDI",
+    "surveyNo": "950",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Madhavan Chettiar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Nikhil Nair",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1950",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|951|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1951",
+    "village": "PERUNGUDI",
+    "surveyNo": "951",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Murugan Iyer",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Arjun Reddy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1951",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|952|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1952",
+    "village": "PERUNGUDI",
+    "surveyNo": "952",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Selvi Naidu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Priya Prabhu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1952",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|953|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1953",
+    "village": "PERUNGUDI",
+    "surveyNo": "953",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Raghavan Mudaliar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Vikram Shankar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1953",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|954|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1954",
+    "village": "PERUNGUDI",
+    "surveyNo": "954",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kalyani Devar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Divya Mohan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1954",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|955|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1955",
+    "village": "PERUNGUDI",
+    "surveyNo": "955",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Senthil Gounder",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Harish Babu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1955",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|956|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1956",
+    "village": "PERUNGUDI",
+    "surveyNo": "956",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Meenakshi Nadar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Nandhini Suresh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1956",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|957|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1957",
+    "village": "PERUNGUDI",
+    "surveyNo": "957",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Balaji Bala",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Kiran Ramesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1957",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|958|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1958",
+    "village": "PERUNGUDI",
+    "surveyNo": "958",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Revathi Srinivasan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Swathi Mahesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1958",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|959|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1959",
+    "village": "PERUNGUDI",
+    "surveyNo": "959",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Prakash Thiagarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Manoj Vijayan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1959",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|960|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1960",
+    "village": "PERUNGUDI",
+    "surveyNo": "960",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Valli Rajendran",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Deepika Kannan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1960",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|961|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1961",
+    "village": "PERUNGUDI",
+    "surveyNo": "961",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Saravanan Sundaram",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1961",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|962|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1962",
+    "village": "PERUNGUDI",
+    "surveyNo": "962",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Anitha Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1962",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|963|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1963",
+    "village": "PERUNGUDI",
+    "surveyNo": "963",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Karthikeyan Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1963",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|964|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1964",
+    "village": "PERUNGUDI",
+    "surveyNo": "964",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Bhavani Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1964",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|965|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1965",
+    "village": "PERUNGUDI",
+    "surveyNo": "965",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Dinesh Subramanian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1965",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|966|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1966",
+    "village": "PERUNGUDI",
+    "surveyNo": "966",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Geetha Ramasamy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1966",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|967|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1967",
+    "village": "PERUNGUDI",
+    "surveyNo": "967",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Elango Venkatesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1967",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|968|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1968",
+    "village": "PERUNGUDI",
+    "surveyNo": "968",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Hema Ganesan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1968",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|969|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1969",
+    "village": "PERUNGUDI",
+    "surveyNo": "969",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Jagadish Pandian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1969",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|970|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1970",
+    "village": "PERUNGUDI",
+    "surveyNo": "970",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Indira Chettiar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1970",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|971|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1971",
+    "village": "PERUNGUDI",
+    "surveyNo": "971",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kumanan Iyer",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1971",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|972|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1972",
+    "village": "PERUNGUDI",
+    "surveyNo": "972",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Janaki Naidu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1972",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|973|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1973",
+    "village": "PERUNGUDI",
+    "surveyNo": "973",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Logesh Mudaliar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1973",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|974|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1974",
+    "village": "PERUNGUDI",
+    "surveyNo": "974",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kamala Devar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1974",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|975|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1975",
+    "village": "PERUNGUDI",
+    "surveyNo": "975",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Madhavan Gounder",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1975",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|976|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1976",
+    "village": "PERUNGUDI",
+    "surveyNo": "976",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Murugan Nadar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1976",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|977|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1977",
+    "village": "PERUNGUDI",
+    "surveyNo": "977",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Selvi Bala",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1977",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|978|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1978",
+    "village": "PERUNGUDI",
+    "surveyNo": "978",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Raghavan Srinivasan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1978",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|979|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1979",
+    "village": "PERUNGUDI",
+    "surveyNo": "979",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kalyani Thiagarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1979",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|980|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1980",
+    "village": "PERUNGUDI",
+    "surveyNo": "980",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Senthil Rajendran",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1980",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|981|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1981",
+    "village": "PERUNGUDI",
+    "surveyNo": "981",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Meenakshi Sundaram",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1981",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|982|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1982",
+    "village": "PERUNGUDI",
+    "surveyNo": "982",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Balaji Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1982",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|983|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1983",
+    "village": "PERUNGUDI",
+    "surveyNo": "983",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Revathi Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1983",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|984|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1984",
+    "village": "PERUNGUDI",
+    "surveyNo": "984",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Prakash Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1984",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|985|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1985",
+    "village": "PERUNGUDI",
+    "surveyNo": "985",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Valli Subramanian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1985",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|986|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1986",
+    "village": "PERUNGUDI",
+    "surveyNo": "986",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Saravanan Ramasamy",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1986",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|987|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1987",
+    "village": "PERUNGUDI",
+    "surveyNo": "987",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Anitha Venkatesh",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1987",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|988|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1988",
+    "village": "PERUNGUDI",
+    "surveyNo": "988",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Karthikeyan Ganesan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1988",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|989|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1989",
+    "village": "PERUNGUDI",
+    "surveyNo": "989",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Bhavani Pandian",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1989",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|990|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1990",
+    "village": "PERUNGUDI",
+    "surveyNo": "990",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Dinesh Chettiar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1990",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|991|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1991",
+    "village": "PERUNGUDI",
+    "surveyNo": "991",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Geetha Iyer",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1991",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|992|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1992",
+    "village": "PERUNGUDI",
+    "surveyNo": "992",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Elango Naidu",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1992",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|993|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1993",
+    "village": "PERUNGUDI",
+    "surveyNo": "993",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Hema Mudaliar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1993",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|994|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1994",
+    "village": "PERUNGUDI",
+    "surveyNo": "994",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Jagadish Devar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Varun Mohan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1994",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|995|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1995",
+    "village": "PERUNGUDI",
+    "surveyNo": "995",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Indira Gounder",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": null
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1995",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|996|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1996",
+    "village": "PERUNGUDI",
+    "surveyNo": "996",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kumanan Nadar",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Sivakumar Natarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1996",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|997|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1997",
+    "village": "PERUNGUDI",
+    "surveyNo": "997",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Janaki Bala",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Sivakumar Krishnan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1997",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|998|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1998",
+    "village": "PERUNGUDI",
+    "surveyNo": "998",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Logesh Srinivasan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Sivakumar Pillai",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1998",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|999|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-1999",
+    "village": "PERUNGUDI",
+    "surveyNo": "999",
+    "subdivisionNo": "1",
+    "landType": "RURAL",
+    "classification": "WET",
+    "extent": 2400,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Kamala Thiagarajan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      },
+      {
+        "name": "Ishwarya Vijayan",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 50
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/1999",
+    "district": "CHN",
+    "taluk": "SHOL"
+  },
+  "PERUNGUDI|1000|1": {
+    "responseStatus": "FOUND",
+    "recordNumber": "PATTA-PER-2000",
+    "village": "PERUNGUDI",
+    "surveyNo": "1000",
+    "subdivisionNo": "1",
+    "landType": "URBAN",
+    "classification": "DRY",
+    "extent": 4800,
+    "extentUnit": "SQ_FT",
+    "owners": [
+      {
+        "name": "Madhavan Rajendran",
+        "relationType": null,
+        "relatedPersonName": null,
+        "sharePct": 100
+      }
+    ],
+    "sourceReference": "TN-REVENUE-API/PATTA/PER/2000",
     "district": "CHN",
     "taluk": "SHOL"
   }
