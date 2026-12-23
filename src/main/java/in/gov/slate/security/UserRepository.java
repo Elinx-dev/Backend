@@ -292,8 +292,13 @@ public class UserRepository {
                 """, new MapSqlParameterSource("jti", jti));
     }
 
-    public void revokeSession(UUID jti) {
-        jdbc.update("UPDATE sec.user_session SET revoked_at = now() WHERE jti = :jti AND revoked_at IS NULL",
+    public void lockUser(long userId) {
+        jdbc.query("SELECT id FROM sec.app_user WHERE id = :id FOR UPDATE",
+                new MapSqlParameterSource("id", userId), rs -> null);
+    }
+
+    public int revokeSession(UUID jti) {
+        return jdbc.update("UPDATE sec.user_session SET revoked_at = now() WHERE jti = :jti AND revoked_at IS NULL",
                 new MapSqlParameterSource("jti", jti));
     }
 
