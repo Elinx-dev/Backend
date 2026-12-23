@@ -94,7 +94,17 @@ class AuthServiceTest {
 
         assertThat(result).containsEntry("mfaRequired", false).containsEntry("accessToken", "access-token");
         verify(users).consumeLoginOtp(challengeId);
+        verify(users).revokeAllSessions(user.id());
         verify(users).openSession(eq(user.id()), eq(jti), any(OffsetDateTime.class), eq("127.0.0.1"), eq("test"));
+    }
+
+    @Test
+    void logoutRevokesCurrentAndAllUserSessions() {
+        UUID jti = UUID.randomUUID();
+        service.logout(1L, jti.toString());
+
+        verify(users).revokeSession(jti);
+        verify(users).revokeAllSessions(1L);
     }
 
     @Test

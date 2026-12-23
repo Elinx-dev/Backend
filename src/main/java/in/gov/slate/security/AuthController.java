@@ -25,10 +25,12 @@ public class AuthController {
 
     private final AuthService auth;
     private final UserRepository users;
+    private final CaptchaService captcha;
 
-    public AuthController(AuthService auth, UserRepository users) {
+    public AuthController(AuthService auth, UserRepository users, CaptchaService captcha) {
         this.auth = auth;
         this.users = users;
+        this.captcha = captcha;
     }
 
     public record LoginBody(@NotBlank @Size(max = 320) String loginId,
@@ -39,7 +41,9 @@ public class AuthController {
                           @NotBlank @Pattern(regexp = "\\d{6}") String otp) {
     }
 
-    public record PasswordResetRequest(@NotBlank @Size(max = 320) String loginId) {
+    public record PasswordResetRequest(@NotBlank @Size(max = 320) String loginId,
+                                       @NotBlank @Size(max = 64) String captchaId,
+                                       @NotBlank @Size(max = 16) String captchaAnswer) {
     }
 
     public record PasswordResetConfirm(@NotBlank @Size(max = 128) String token,
@@ -51,6 +55,13 @@ public class AuthController {
         return ResponseEntity.ok()
                 .cacheControl(CacheControl.noStore())
                 .body(Map.of("algorithm", "RSA-OAEP-256", "publicKey", auth.publicKey()));
+    }
+
+    @GetMapping("/captcha")
+    public ResponseEntity<Map<String, Object>> captcha() {
+        return ResponseEntity.ok()
+                .cacheControl(CacheControl.noStore())
+                .body(captcha.generate());
     }
 
     @PostMapping("/login")
@@ -66,8 +77,20 @@ public class AuthController {
     }
 
     @PostMapping("/password-reset/request")
-    public Map<String, Object> requestPasswordReset(@Valid @RequestBody PasswordResetRequest body) {
-        return auth.requestPasswordReset(body.loginId().trim());
+    public Map<String, Object> requestPasswordReset(@Valid @RequestBody PasswordResetRequest body,
+                                                    HttpServletRequest request) {
+        String loginId = body.loginId().trim();
+        captcha.checkPasswordResetRateLimit(clientIp(request), loginId);
+        captcha.verifyAndConsume(body.captchaId(), body.captchaAnswer());
+        return auth.requestPasswordReset(loginId);
+    }
+
+    private String clientIp(HttpServletRequest request) {
+        String forwarded = request.getHeader("X-Forwarded-For");
+        if (forwarded != null && !forwarded.isBlank()) {
+            return forwarded.split(",")[0].trim();
+        }
+        return request.getRemoteAddr();
     }
 
     @PostMapping("/password-reset/confirm")
@@ -98,7 +121,10 @@ public class AuthController {
     @PostMapping("/logout")
     public ResponseEntity<Void> logout() {
         var authentication = SecurityContextHolder.getContext().getAuthentication();
-        if (authentication != null && authentication.getCredentials() != null) {
+        if (authentication != null && authentication.getPrincipal() instanceof CurrentUser current) {
+            String jti = authentication.getCredentials() != null ? authentication.getCredentials().toString() : null;
+            auth.logout(current.id(), jti);
+        } else if (authentication != null && authentication.getCredentials() != null) {
             auth.logout(authentication.getCredentials().toString());
         }
         return ResponseEntity.noContent().build();

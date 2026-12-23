@@ -217,6 +217,9 @@ public class AuthService {
 
     private Map<String, Object> issueToken(UserRepository.UserRow user, String ip, String userAgent,
                                            boolean recordLogin) {
+        if (recordLogin) {
+            users.revokeAllSessions(user.id());
+        }
         var issued = jwt.issue(user.id(), user.username(), user.stateCode());
         users.openSession(user.id(), issued.jti(), issued.expiresAt().atOffset(ZoneOffset.UTC), ip, userAgent);
         if (recordLogin) {
@@ -259,6 +262,14 @@ public class AuthService {
 
     public void logout(String jti) {
         users.revokeSession(parseUuid(jti, "Invalid session"));
+    }
+
+    @Transactional
+    public void logout(long userId, String jti) {
+        if (jti != null && !jti.isBlank()) {
+            users.revokeSession(parseUuid(jti, "Invalid session"));
+        }
+        users.revokeAllSessions(userId);
     }
 
     private void validateNewPassword(String password) {
