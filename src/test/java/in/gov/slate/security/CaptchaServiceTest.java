@@ -3,10 +3,7 @@ package in.gov.slate.security;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import java.nio.charset.StandardCharsets;
 import java.util.Base64;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;
@@ -18,26 +15,26 @@ class CaptchaServiceTest {
     private final CaptchaService service = new CaptchaService();
 
     @Test
-    void generateAndVerifySingleUseCaptcha() {
+    void generatePngAndVerifySingleUseCaptcha() {
         var generated = service.generate();
         String id = (String) generated.get("captchaId");
         String dataUrl = (String) generated.get("imageDataUrl");
         assertThat(id).isNotBlank();
-        assertThat(dataUrl).startsWith("data:image/svg+xml;base64,");
+        assertThat(dataUrl).startsWith("data:image/png;base64,");
+        byte[] png = Base64.getDecoder().decode(dataUrl.substring("data:image/png;base64,".length()));
+        assertThat(png.length).isGreaterThan(100);
+        // PNG magic bytes: 89 50 4E 47
+        assertThat(png[0]).isEqualTo((byte) 0x89);
+        assertThat(png[1]).isEqualTo((byte) 0x50);
+        assertThat(png[2]).isEqualTo((byte) 0x4E);
+        assertThat(png[3]).isEqualTo((byte) 0x47);
 
-        String svg = new String(
-                Base64.getDecoder().decode(dataUrl.substring("data:image/svg+xml;base64,".length())),
-                StandardCharsets.UTF_8);
-        StringBuilder code = new StringBuilder();
-        Matcher m = Pattern.compile(">([A-Z0-9])</text>").matcher(svg);
-        while (m.find()) {
-            code.append(m.group(1));
-        }
+        String code = service.answerForTest(id);
         assertThat(code).hasSize(6);
 
-        service.verifyAndConsume(id, code.toString().toLowerCase());
+        service.verifyAndConsume(id, code.toLowerCase());
 
-        assertThatThrownBy(() -> service.verifyAndConsume(id, code.toString()))
+        assertThatThrownBy(() -> service.verifyAndConsume(id, code))
                 .isInstanceOf(ApiException.class)
                 .extracting(e -> ((ApiException) e).getStatus())
                 .isEqualTo(HttpStatus.BAD_REQUEST);
@@ -54,11 +51,16 @@ class CaptchaServiceTest {
     }
 
     @Test
-    void passwordResetRateLimitBlocksSixthRequest() {
+    void passwordResetRateLimitsIpAndAccountSeparately() {
         for (int i = 0; i < 5; i++) {
-            service.checkPasswordResetRateLimit("203.0.113.10", "ro.adyar");
+            service.checkIpRateLimit("203.0.113.10");
+            service.checkAccountRateLimit("uid:1");
         }
-        assertThatThrownBy(() -> service.checkPasswordResetRateLimit("203.0.113.10", "ro.adyar"))
+        assertThatThrownBy(() -> service.checkIpRateLimit("203.0.113.10"))
+                .isInstanceOf(ApiException.class)
+                .extracting(e -> ((ApiException) e).getStatus())
+                .isEqualTo(HttpStatus.TOO_MANY_REQUESTS);
+        assertThatThrownBy(() -> service.checkAccountRateLimit("uid:1"))
                 .isInstanceOf(ApiException.class)
                 .extracting(e -> ((ApiException) e).getStatus())
                 .isEqualTo(HttpStatus.TOO_MANY_REQUESTS);

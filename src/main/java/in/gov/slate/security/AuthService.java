@@ -155,11 +155,14 @@ public class AuthService {
     @Transactional
     public Map<String, Object> refresh(CurrentUser current, String currentJti, String ip, String userAgent) {
         UUID jti = parseUuid(currentJti, "Invalid session");
+        users.lockUser(current.id());
         var user = users.findById(current.id())
                 .orElseThrow(() -> new ApiException(HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED",
                         "Your session has expired"));
         requireActive(user);
-        users.revokeSession(jti);
+        if (users.revokeSession(jti) == 0) {
+            throw new ApiException(HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED", "Your session has expired");
+        }
         return issueToken(user, ip, userAgent, false);
     }
 
@@ -217,6 +220,7 @@ public class AuthService {
 
     private Map<String, Object> issueToken(UserRepository.UserRow user, String ip, String userAgent,
                                            boolean recordLogin) {
+        users.lockUser(user.id());
         if (recordLogin) {
             users.revokeAllSessions(user.id());
         }
@@ -266,6 +270,7 @@ public class AuthService {
 
     @Transactional
     public void logout(long userId, String jti) {
+        users.lockUser(userId);
         if (jti != null && !jti.isBlank()) {
             users.revokeSession(parseUuid(jti, "Invalid session"));
         }

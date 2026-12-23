@@ -1,5 +1,6 @@
 package in.gov.slate.security;
 
+import java.util.Locale;
 import java.util.Map;
 
 import org.springframework.http.CacheControl;
@@ -80,17 +81,13 @@ public class AuthController {
     public Map<String, Object> requestPasswordReset(@Valid @RequestBody PasswordResetRequest body,
                                                     HttpServletRequest request) {
         String loginId = body.loginId().trim();
-        captcha.checkPasswordResetRateLimit(clientIp(request), loginId);
+        captcha.checkIpRateLimit(request.getRemoteAddr());
         captcha.verifyAndConsume(body.captchaId(), body.captchaAnswer());
+        String accountKey = users.findByLoginId(loginId)
+                .map(u -> "uid:" + u.id())
+                .orElse("raw:" + loginId.toLowerCase(Locale.ROOT));
+        captcha.checkAccountRateLimit(accountKey);
         return auth.requestPasswordReset(loginId);
-    }
-
-    private String clientIp(HttpServletRequest request) {
-        String forwarded = request.getHeader("X-Forwarded-For");
-        if (forwarded != null && !forwarded.isBlank()) {
-            return forwarded.split(",")[0].trim();
-        }
-        return request.getRemoteAddr();
     }
 
     @PostMapping("/password-reset/confirm")
