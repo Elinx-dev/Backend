@@ -293,7 +293,7 @@ public class UserRepository {
     }
 
     public void lockUser(long userId) {
-        jdbc.query("SELECT id FROM sec.app_user WHERE id = :id FOR UPDATE",
+        jdbc.query("SELECT id FROM sec.user WHERE id = :id FOR UPDATE",
                 new MapSqlParameterSource("id", userId), rs -> null);
     }
 
