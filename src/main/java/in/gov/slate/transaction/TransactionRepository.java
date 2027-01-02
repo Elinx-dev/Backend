@@ -37,8 +37,8 @@ public class TransactionRepository {
         var txnParam = new MapSqlParameterSource("txnId", id);
         var propParam = new MapSqlParameterSource("propertyId", propertyId);
 
-        Map<String, Object> property = jdbc.queryForList(
-                "SELECT * FROM core.property WHERE id = :propertyId", propParam).get(0);
+        Map<String, Object> property = pii.revealRow(jdbc.queryForList(
+                "SELECT * FROM core.property WHERE id = :propertyId", propParam).get(0));
 
         List<Map<String, Object>> parties = pii.revealRows(jdbc.queryForList("""
                 SELECT id, side, role, seq, party_type, name, aadhaar_last4, karta_name, pan, address,

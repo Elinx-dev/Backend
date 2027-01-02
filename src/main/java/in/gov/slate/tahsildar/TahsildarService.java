@@ -66,6 +66,12 @@ public class TahsildarService {
     private final NamedParameterJdbcTemplate jdbc;
     private final TransactionRepository repository;
     private final RevenueService revenue;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public TahsildarService(NamedParameterJdbcTemplate jdbc, TransactionRepository repository,
                             RevenueService revenue) {
@@ -207,8 +213,8 @@ public class TahsildarService {
     }
 
     private List<Map<String, Object>> records(CurrentUser user) {
-        return jdbc.queryForList(RECORD_SELECT + " ORDER BY t.registered_at DESC NULLS LAST, t.id DESC",
-                        scope(user)).stream()
+        return pii.revealRows(jdbc.queryForList(RECORD_SELECT + " ORDER BY t.registered_at DESC NULLS LAST, t.id DESC",
+                        scope(user))).stream()
                 .map(TahsildarService::enrich)
                 .sorted(Comparator.comparing((Map<String, Object> r) ->
                         TahsildarStage.valueOf((String) r.get("stage")).actionRequired() ? 0 : 1))
@@ -216,8 +222,8 @@ public class TahsildarService {
     }
 
     private Map<String, Object> loadRecord(CurrentUser user, String txnRef) {
-        var rows = jdbc.queryForList(RECORD_SELECT + " AND t.txn_ref = :txnRef",
-                scope(user).addValue("txnRef", txnRef));
+        var rows = pii.revealRows(jdbc.queryForList(RECORD_SELECT + " AND t.txn_ref = :txnRef",
+                scope(user).addValue("txnRef", txnRef)));
         if (rows.isEmpty()) {
             throw ApiException.notFound("Record " + txnRef + " in your taluk");
         }

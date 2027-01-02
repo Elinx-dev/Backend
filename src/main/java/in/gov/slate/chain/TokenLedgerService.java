@@ -36,6 +36,12 @@ public class TokenLedgerService {
     private final TokenRuleConnector rules;
     private final ObjectMapper mapper;
     private final AuditService audit;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public TokenLedgerService(NamedParameterJdbcTemplate jdbc, ChainService chain, TokenRuleConnector rules,
                               ObjectMapper mapper, AuditService audit) {
@@ -269,7 +275,9 @@ public class TokenLedgerService {
                  WHERE t.id = :id AND o.effective_to IS NULL ORDER BY o.id
                 """, new MapSqlParameterSource("id", tokenId)).stream().map(o -> {
                     Map<String, Object> r = new LinkedHashMap<>(o);
-                    r.put("holder_hash", TokenService.holderHash(tokenRef, (String) o.get("owner_name")));
+                    String name = pii.reveal((String) o.get("owner_name"));
+                    r.put("owner_name", name);
+                    r.put("holder_hash", TokenService.holderHash(tokenRef, name));
                     return r;
                 }).toList());
         out.put("encumbrances", encumbrances(tokenId));

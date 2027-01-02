@@ -56,10 +56,16 @@ public class PropertyService {
     }
 
     private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+    private in.gov.slate.chain.PropertyIntegrityService integrity;
 
     @org.springframework.beans.factory.annotation.Autowired
     void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
         this.pii = pii;
+    }
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    void setIntegrityService(in.gov.slate.chain.PropertyIntegrityService integrity) {
+        this.integrity = integrity;
     }
 
     public record OwnerInput(@NotBlank String ownerName, String aadhaarNumber, String pan,
@@ -172,10 +178,10 @@ public class PropertyService {
                 .addValue("wardNo", req.wardNo())
                 .addValue("street", req.street())
                 .addValue("doorNo", req.doorNo())
-                .addValue("boundaryNorth", req.boundaryNorth())
-                .addValue("boundarySouth", req.boundarySouth())
-                .addValue("boundaryEast", req.boundaryEast())
-                .addValue("boundaryWest", req.boundaryWest())
+                .addValue("boundaryNorth", pii.protect(req.boundaryNorth()))
+                .addValue("boundarySouth", pii.protect(req.boundarySouth()))
+                .addValue("boundaryEast", pii.protect(req.boundaryEast()))
+                .addValue("boundaryWest", pii.protect(req.boundaryWest()))
                 .addValue("guidelineValue", req.guidelineValue())
                 .addValue("guidelineValueReference", req.guidelineValueReference())
                 .addValue("isApartmentUnit", Boolean.TRUE.equals(req.isApartmentUnit()))
@@ -248,7 +254,7 @@ public class PropertyService {
                         """, new MapSqlParameterSource()
                         .addValue("propertyId", id)
                         .addValue("ownerType", req.ownerTypeCode())
-                        .addValue("name", o.ownerName().trim())
+                        .addValue("name", pii.protect(o.ownerName().trim()))
                         .addValue("aadhaarNumber", pii.protect(form.ownerAadhaar() ? o.aadhaarNumber() : null))
                         .addValue("pan", pii.protect(o.pan()))
                         .addValue("mobile", pii.protect(form.ownerMobile() ? o.mobile() : null))
@@ -343,7 +349,7 @@ public class PropertyService {
         if (rows.isEmpty()) {
             throw ApiException.notFound("Property " + propertyRef);
         }
-        Map<String, Object> property = new LinkedHashMap<>(rows.get(0));
+        Map<String, Object> property = pii.revealRow(new LinkedHashMap<>(rows.get(0)));
         long id = ((Number) property.get("id")).longValue();
         var idParam = new MapSqlParameterSource("propertyId", id);
         property.put("registeredOwners", pii.revealRows(jdbc.queryForList("""
@@ -367,11 +373,11 @@ public class PropertyService {
                  WHERE property_id = :propertyId
                  ORDER BY seq
                 """, idParam));
-        property.put("revenueOwners", jdbc.queryForList("""
+        property.put("revenueOwners", pii.revealRows(jdbc.queryForList("""
                 SELECT revenue_record_ref, owners, extent_value, extent_unit, fetched_at
                   FROM revenue.current_state WHERE property_id = :propertyId
                  ORDER BY fetched_at DESC LIMIT 1
-                """, idParam));
+                """, idParam)));
         List<Map<String, Object>> chainRows = jdbc.queryForList("""
           SELECT id, seq, executor_name, claimant_name, transaction_date, nature_of_transaction,
                  reference_no, survey_no
@@ -387,6 +393,9 @@ public class PropertyService {
         if (Boolean.TRUE.equals(property.get("is_apartment_unit"))) {
             property.put("apartmentDetail", jdbc.queryForList(
                     "SELECT * FROM core.property_apartment_detail WHERE property_id = :propertyId", idParam));
+        }
+        if (integrity != null) {
+            property.put("integrity", integrity.verifyProperty(id));
         }
         return property;
     }

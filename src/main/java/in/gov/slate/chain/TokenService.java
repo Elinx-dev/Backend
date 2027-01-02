@@ -63,6 +63,12 @@ public class TokenService {
     private final NumberingService numbering;
     private final ChainService chain;
     private final ObjectMapper mapper;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public TokenService(NamedParameterJdbcTemplate jdbc, NumberingService numbering, ChainService chain,
                         ObjectMapper mapper) {
@@ -335,7 +341,7 @@ public class TokenService {
                 SELECT owner_name, share_pct FROM core.property_owner
                  WHERE property_id = :id AND effective_to IS NULL ORDER BY id
                 """, new MapSqlParameterSource("id", propertyId),
-                (rs, i) -> new Owner(rs.getString("owner_name"), rs.getBigDecimal("share_pct")));
+                (rs, i) -> new Owner(pii.reveal(rs.getString("owner_name")), rs.getBigDecimal("share_pct")));
     }
 
     public Map<String, Object> tokenState(long tokenId, String operation) {
@@ -445,7 +451,8 @@ public class TokenService {
                 """, new MapSqlParameterSource("id", propertyId));
         Map<String, Object> geo = new LinkedHashMap<>();
         if (!geoRows.isEmpty()) {
-            geoRows.get(0).forEach((k, v) -> geo.put(k, v == null ? null : v.toString()));
+            Map<String, Object> row = pii.revealRow(new LinkedHashMap<>(geoRows.get(0)));
+            row.forEach((k, v) -> geo.put(k, v == null ? null : v.toString()));
         }
         byte[] geoHash = Hashes.sha256(json(geo));
         Map<String, Object> meta = new LinkedHashMap<>();

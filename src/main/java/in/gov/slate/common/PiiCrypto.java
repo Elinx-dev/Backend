@@ -32,10 +32,12 @@ public class PiiCrypto {
     private static final int TAG_BITS = 128;
     private static final String LOCAL_DEMO_SECRET = "local-demo-pii-key";
 
-    /** Columns holding personal data that is encrypted at rest. */
+    /** Columns holding personal/sensitive property data that is encrypted at rest. */
     public static final Set<String> ENCRYPTED_FIELDS = Set.of(
             "aadhaar_number", "representative_aadhaar", "pan", "representative_pan",
-            "mobile", "representative_mobile", "address");
+            "mobile", "representative_mobile", "address",
+            "owner_name", "patta_no", "revenue_record_number", "revenue_record_ref",
+            "boundary_north", "boundary_south", "boundary_east", "boundary_west");
 
     private final SecureRandom random = new SecureRandom();
     private final String activeKeyId;
@@ -133,7 +135,26 @@ public class PiiCrypto {
                 row.put(field, reveal((String) value));
             }
         }
+        if (isEncrypted(row.get("name"))) {
+            row.put("name", reveal((String) row.get("name")));
+        }
         return row;
+    }
+
+    /** Decrypts comma-separated aggregates such as {@code string_agg(o.owner_name, ', ')}. */
+    public String revealCsv(String csv) {
+        if (csv == null || csv.isBlank() || !csv.contains(PREFIX)) {
+            return csv;
+        }
+        String[] parts = csv.split(",\\s*");
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < parts.length; i++) {
+            if (i > 0) {
+                sb.append(", ");
+            }
+            sb.append(reveal(parts[i]));
+        }
+        return sb.toString();
     }
 
     public static String mask(String field, String value) {

@@ -67,6 +67,24 @@ public class AuthEmailService {
         return exposeDemoSecrets && !enabled && !live;
     }
 
+    /** Sends an operational/integrity alert email when mail delivery is enabled; never throws into callers. */
+    public boolean sendSystemAlert(String recipient, String subject, String body) {
+        if (recipient == null || recipient.isBlank()) {
+            return false;
+        }
+        if (!enabled) {
+            log.warn("SLATE alert mail skipped (slate.mail.enabled=false) recipient={} subject={}", recipient, subject);
+            return false;
+        }
+        try {
+            send(recipient, subject, body, "integrity alert", true);
+            return true;
+        } catch (Exception ex) {
+            log.error("SLATE alert mail delivery failed recipient={} subject={}: {}", recipient, subject, ex.getMessage());
+            return false;
+        }
+    }
+
     private void send(String recipient, String subject, String body, String purpose, boolean live) {
         if (!enabled && !live) {
             if (!exposeDemoSecrets) {

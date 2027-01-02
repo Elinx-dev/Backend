@@ -102,10 +102,10 @@ public class PartitionService {
     }
 
     private List<Map<String, Object>> currentOwners(TransactionContext ctx) {
-        return jdbc.queryForList("""
+        return pii.revealRows(jdbc.queryForList("""
                 SELECT id, owner_name, owner_type_code FROM core.property_owner
                  WHERE property_id = :propertyId AND effective_to IS NULL ORDER BY id
-                """, new MapSqlParameterSource("propertyId", ctx.transaction().get("property_id")));
+                """, new MapSqlParameterSource("propertyId", ctx.transaction().get("property_id"))));
     }
 
     private List<Map<String, Object>> parcels(TransactionContext ctx) {

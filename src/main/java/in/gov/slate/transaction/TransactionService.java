@@ -63,10 +63,16 @@ public class TransactionService {
     }
 
     private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+    private in.gov.slate.chain.PropertyIntegrityService integrity;
 
     @org.springframework.beans.factory.annotation.Autowired
     void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
         this.pii = pii;
+    }
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    void setIntegrityService(in.gov.slate.chain.PropertyIntegrityService integrity) {
+        this.integrity = integrity;
     }
 
     public record CreateRequest(@NotBlank String propertyRef, @NotBlank String deedTypeCode,
@@ -119,6 +125,9 @@ public class TransactionService {
             throw ApiException.notFound("Property " + req.propertyRef());
         }
         Map<String, Object> property = propertyRows.get(0);
+        if (integrity != null) {
+            integrity.requireVerifiedForTransfer(((Number) property.get("id")).longValue());
+        }
         if ("RELEASE".equals(req.deedTypeCode())) {
             requireCoOwners(property);
         }
