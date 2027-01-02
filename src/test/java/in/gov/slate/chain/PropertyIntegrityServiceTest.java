@@ -88,7 +88,7 @@ class PropertyIntegrityServiceTest {
                 "metadata_hash", "0x11", "geo_hash", geoHash);
 
         when(jdbc.queryForList(anyString(), any(SqlParameterSource.class)))
-                .thenReturn(List.of(propRow), List.of(tokenRow), List.of(ownerRow), List.of(histRow), List.of(metaRow));
+                .thenReturn(List.of(propRow), List.of(tokenRow), List.of(histRow), List.of(ownerRow), List.of(metaRow));
         when(jdbc.query(anyString(), any(SqlParameterSource.class), any(ResultSetExtractor.class))).thenReturn(null);
         when(chain.connected("TN")).thenReturn(true);
         when(chain.read(eq(Org.REGISTRATION), eq("ReadParcel"), eq(tokenRef))).thenReturn(mapper.writeValueAsString(Map.of(
@@ -161,7 +161,7 @@ class PropertyIntegrityServiceTest {
                 "metadata_hash", "0x22", "geo_hash", anchoredGeoHash);
 
         when(jdbc.queryForList(anyString(), any(SqlParameterSource.class)))
-                .thenReturn(List.of(propRow), List.of(tokenRow), List.of(tamperedOwnerRow), List.of(histRow), List.of(metaRow));
+                .thenReturn(List.of(propRow), List.of(tokenRow), List.of(histRow), List.of(tamperedOwnerRow), List.of(metaRow), List.of(), List.of());
         when(jdbc.query(anyString(), any(SqlParameterSource.class), any(ResultSetExtractor.class))).thenReturn(null);
         when(chain.connected("TN")).thenReturn(true);
         when(chain.read(eq(Org.REGISTRATION), eq("ReadParcel"), eq(tokenRef))).thenReturn(mapper.writeValueAsString(Map.of(

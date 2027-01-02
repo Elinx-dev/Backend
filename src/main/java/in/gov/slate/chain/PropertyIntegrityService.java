@@ -19,6 +19,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 import in.gov.slate.chain.FabricLedger.Org;
 import in.gov.slate.common.ApiException;
+import in.gov.slate.common.CurrentUser;
 import in.gov.slate.common.Hashes;
 import in.gov.slate.common.PiiCrypto;
 
@@ -59,8 +60,10 @@ public class PropertyIntegrityService {
     }
 
     public Map<String, Object> verifyPropertyByRef(String propertyRef) {
-        var rows = jdbc.queryForList("SELECT id FROM core.property WHERE property_ref = :ref",
-                new MapSqlParameterSource("ref", propertyRef));
+        CurrentUser user = CurrentUser.require();
+        var rows = jdbc.queryForList(
+                "SELECT id FROM core.property WHERE property_ref = :ref AND state_code = :stateCode",
+                new MapSqlParameterSource().addValue("ref", propertyRef).addValue("stateCode", user.stateCode()));
         if (rows.isEmpty()) {
             throw ApiException.notFound("Property " + propertyRef);
         }
@@ -116,17 +119,8 @@ public class PropertyIntegrityService {
         String parcelJson = chain.read(Org.REGISTRATION, "ReadParcel", tokenRef);
         Map<String, Object> ledger = parcelJson == null ? null : parseMap(parcelJson);
         if (ledger == null) {
-            Boolean hasMined = jdbc.queryForObject("""
-                    SELECT EXISTS (SELECT 1 FROM chain.blockchain_transaction
-                                    WHERE token_id = :id AND status = 'MINED')
-                    """, new MapSqlParameterSource("id", tokenId), Boolean.class);
-            if (Boolean.TRUE.equals(hasMined)) {
-                List<String> changed = List.of("Token Record Missing on Hyperledger Fabric");
-                return baseResult(stateCode, propertyRef, prop.get("ulpin"), tokenRef, "MISMATCH", true,
-                        changed, mismatchMessage(changed));
-            }
-            return baseResult(stateCode, propertyRef, prop.get("ulpin"), tokenRef, "NOT_ON_LEDGER", false,
-                    List.of(), null);
+            return baseResult(stateCode, propertyRef, prop.get("ulpin"), tokenRef, "LEDGER_UNAVAILABLE", false,
+                    List.of(), "Unable to read parcel state from Hyperledger Fabric");
         }
 
         Set<String> changedFields = new LinkedHashSet<>();
@@ -139,12 +133,8 @@ public class PropertyIntegrityService {
             changedFields.add("Property Reference");
         }
 
-        // 2. Live owners vs Hyperledger Fabric holders & last anchored owner set
-        List<TokenService.Owner> liveOwners = liveOwners(propertyId);
-        String liveOwnerSetHash = Hashes.hex(TokenService.ownerSetHash(liveOwners));
-        List<String> liveHolders = TokenService.holders(tokenRef, liveOwners);
-        List<String> ledgerHolders = stringList(ledger.get("holders"));
-
+        // 2. Live owners vs Hyperledger Fabric holders & last anchored owner set (active tokens only;
+        // retired/superseded parent tokens close core.property_owner while Fabric retains former holders)
         var histRows = jdbc.queryForList("""
                 SELECT state_version, owner_set_json::text AS owner_set_json,
                        '0x' || encode(owner_set_hash, 'hex') AS owner_set_hash,
@@ -156,11 +146,18 @@ public class PropertyIntegrityService {
                 """, new MapSqlParameterSource("id", tokenId));
         Map<String, Object> latestHist = histRows.isEmpty() ? null : histRows.get(0);
 
-        boolean holdersDiffer = !ledgerHolders.isEmpty() && !Set.copyOf(liveHolders).equals(Set.copyOf(ledgerHolders));
-        boolean ownerHashDiffers = latestHist != null
-                && !liveOwnerSetHash.equalsIgnoreCase(str(latestHist.get("owner_set_hash")));
-        if (holdersDiffer || ownerHashDiffers) {
-            changedFields.add("Owner Name / Ownership Share");
+        if ("ACTIVE".equalsIgnoreCase(dbTokenStatus)) {
+            List<TokenService.Owner> liveOwners = liveOwners(propertyId);
+            String liveOwnerSetHash = Hashes.hex(TokenService.ownerSetHash(liveOwners));
+            List<String> liveHolders = TokenService.holders(tokenRef, liveOwners);
+            List<String> ledgerHolders = stringList(ledger.get("holders"));
+
+            boolean holdersDiffer = !ledgerHolders.isEmpty() && !Set.copyOf(liveHolders).equals(Set.copyOf(ledgerHolders));
+            boolean ownerHashDiffers = latestHist != null
+                    && !liveOwnerSetHash.equalsIgnoreCase(str(latestHist.get("owner_set_hash")));
+            if (holdersDiffer || ownerHashDiffers) {
+                changedFields.add("Owner Name / Ownership Share");
+            }
         }
 
         // 3. Live geo/survey/extent/boundaries vs Hyperledger Fabric geoHash & anchored metadata snapshot
@@ -191,17 +188,23 @@ public class PropertyIntegrityService {
 
         boolean geoHashMismatch = ledgerGeoHash != null && !ledgerGeoHash.isBlank()
                 && !liveGeoHash.equalsIgnoreCase(ledgerGeoHash);
+        Map<String, Object> latestSurveyGeo = geoHashMismatch ? latestRecordedSurveyGeo(propertyId) : null;
         boolean anySpecificGeoField = false;
         if (anchoredGeo != null) {
             for (var entry : GEO_FIELD_LABELS.entrySet()) {
                 String key = entry.getKey();
                 if (!normalizedEquals(liveGeo.get(key), anchoredGeo.get(key))) {
+                    // Approved survey submissions update core.property without re-minting Fabric geoHash
+                    if (latestSurveyGeo != null && latestSurveyGeo.containsKey(key)
+                            && normalizedEquals(liveGeo.get(key), latestSurveyGeo.get(key))) {
+                        continue;
+                    }
                     changedFields.add(entry.getValue());
                     anySpecificGeoField = true;
                 }
             }
         }
-        if (geoHashMismatch && !anySpecificGeoField) {
+        if (geoHashMismatch && !anySpecificGeoField && latestSurveyGeo == null) {
             changedFields.add("Property Survey / Extent / Boundaries");
         }
 
@@ -242,11 +245,44 @@ public class PropertyIntegrityService {
         List<TokenService.Owner> out = new ArrayList<>(rows.size());
         for (Map<String, Object> r : rows) {
             String name = pii.reveal(str(r.get("owner_name")));
-            BigDecimal share = r.get("share_pct") == null ? BigDecimal.valueOf(100)
+            BigDecimal share = r.get("share_pct") == null ? null
                     : new BigDecimal(r.get("share_pct").toString());
             out.add(new TokenService.Owner(name, share));
         }
         return out;
+    }
+
+    private Map<String, Object> latestRecordedSurveyGeo(long propertyId) {
+        var parcelRows = jdbc.queryForList("""
+                SELECT rp.survey_no, rp.official_subdivision_no AS subdivision_no,
+                       rp.extent_value, rp.extent_unit,
+                       rp.boundary_north, rp.boundary_south, rp.boundary_east, rp.boundary_west,
+                       rp.geometry_geojson::text AS geometry
+                  FROM survey.resulting_parcel rp
+                 WHERE rp.child_property_id = :id
+                 ORDER BY rp.id DESC LIMIT 1
+                """, new MapSqlParameterSource("id", propertyId));
+        if (!parcelRows.isEmpty()) {
+            Map<String, Object> r = parcelRows.get(0);
+            Map<String, Object> out = new LinkedHashMap<>();
+            r.forEach((k, v) -> out.put(k, v == null ? null : pii.reveal(v.toString())));
+            return out;
+        }
+        var subRows = jdbc.queryForList("""
+                SELECT s.survey_no, s.subdivision_no, s.measured_extent AS extent_value, s.extent_unit,
+                       s.boundary_north, s.boundary_south, s.boundary_east, s.boundary_west
+                  FROM survey.submission s
+                  JOIN core.transaction tx ON tx.id = s.transaction_id
+                 WHERE tx.property_id = :id AND s.within_tolerance = TRUE
+                 ORDER BY s.id DESC LIMIT 1
+                """, new MapSqlParameterSource("id", propertyId));
+        if (!subRows.isEmpty()) {
+            Map<String, Object> r = subRows.get(0);
+            Map<String, Object> out = new LinkedHashMap<>();
+            r.forEach((k, v) -> out.put(k, v == null ? null : pii.reveal(v.toString())));
+            return out;
+        }
+        return null;
     }
 
     private Map<String, Object> liveGeo(long propertyId, Map<String, Object> prop) {
