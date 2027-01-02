@@ -256,8 +256,7 @@ public class PropertyIntegrityService {
         var parcelRows = jdbc.queryForList("""
                 SELECT rp.survey_no, rp.official_subdivision_no AS subdivision_no,
                        rp.extent_value, rp.extent_unit,
-                       rp.boundary_north, rp.boundary_south, rp.boundary_east, rp.boundary_west,
-                       rp.geometry_geojson::text AS geometry
+                       rp.boundary_north, rp.boundary_south, rp.boundary_east, rp.boundary_west
                   FROM survey.resulting_parcel rp
                  WHERE rp.child_property_id = :id
                  ORDER BY rp.id DESC LIMIT 1
