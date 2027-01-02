@@ -224,7 +224,7 @@ public class ChainReconciliationService {
                   FROM sec."user" u
                   JOIN sec.user_role ur ON ur.user_id = u.id
                   JOIN sec.role r ON r.id = ur.role_id
-                 WHERE u.is_active = TRUE
+                 WHERE u.status = 'ACTIVE'
                    AND u.email IS NOT NULL AND trim(u.email) <> ''
                    AND r.code = :role
                 """ + (stateCode != null ? " AND trim(u.state_code) = :state" : "");
