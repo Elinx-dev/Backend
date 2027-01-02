@@ -295,10 +295,10 @@ public class RegistrationService {
                     .addValue("unit", schedule.get("extent_unit"))
                     .addValue("surveyNo", surveys.get(0).get("survey_no"))
                     .addValue("subdivisionNo", surveys.get(0).get("subdivision_no"))
-                    .addValue("north", schedule.get("north_boundary"))
-                    .addValue("south", schedule.get("south_boundary"))
-                    .addValue("east", schedule.get("east_boundary"))
-                    .addValue("west", schedule.get("west_boundary"))
+                    .addValue("north", pii.protect(schedule.get("north_boundary")))
+                    .addValue("south", pii.protect(schedule.get("south_boundary")))
+                    .addValue("east", pii.protect(schedule.get("east_boundary")))
+                    .addValue("west", pii.protect(schedule.get("west_boundary")))
                     .addValue("parentId", parentId)
                     .addValue("userId", userId), keyHolder, new String[]{"id"});
             long childId = keyHolder.getKey().longValue();
@@ -329,7 +329,14 @@ public class RegistrationService {
 
     /** The new properties a subdivision or partition transaction created at Register, with their current owners. */
     public List<Map<String, Object>> childProperties(long transactionId) {
-        return jdbc.queryForList(CHILD_PROPERTIES_SQL, new MapSqlParameterSource("txnId", transactionId));
+        List<Map<String, Object>> rows = pii.revealRows(
+                jdbc.queryForList(CHILD_PROPERTIES_SQL, new MapSqlParameterSource("txnId", transactionId)));
+        for (Map<String, Object> r : rows) {
+            if (r.get("owners") instanceof String s) {
+                r.put("owners", pii.revealCsv(s));
+            }
+        }
+        return rows;
     }
 
     public static final String CHILD_PROPERTIES_SQL = """
@@ -454,7 +461,7 @@ public class RegistrationService {
                         :repAadhaar, :repPan, :repMobile)
                     """, new MapSqlParameterSource()
                     .addValue("propertyId", propertyId)
-                    .addValue("name", owner.name())
+                    .addValue("name", pii.protect(owner.name()))
                     .addValue("share", owner.sharePct())
                     .addValue("txnId", ctx.id())
                     .addValue("today", effectiveFrom)

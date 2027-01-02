@@ -77,6 +77,12 @@ public class LineageService {
     private final JurisdictionGuard guard;
     private final AuditService audit;
     private final boolean chainEnabled;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public LineageService(NamedParameterJdbcTemplate jdbc, JurisdictionGuard guard, AuditService audit,
                           @Value("${slate.chain.enabled}") boolean chainEnabled) {
@@ -155,6 +161,11 @@ public class LineageService {
 
         List<Map<String, Object>> nodes = jdbc.queryForList(LINEAGE_SQL,
                 new MapSqlParameterSource("id", id).addValue("stateCode", user.stateCode()));
+        for (Map<String, Object> node : nodes) {
+            if (node.get("current_owners") instanceof String s) {
+                node.put("current_owners", pii.revealCsv(s));
+            }
+        }
 
         Map<String, Object> out = new LinkedHashMap<>();
         out.put("lookupBy", lookupBy);

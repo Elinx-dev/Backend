@@ -52,6 +52,12 @@ public class SurveyService {
     private final AuditService audit;
     private final ObjectMapper mapper;
     private final BigDecimal defaultTolerancePct;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public SurveyService(NamedParameterJdbcTemplate jdbc, TransactionRepository repository, WorkflowEngine workflow,
                          TokenService tokens, RegistrationService registration, NumberingService numbering,
@@ -423,10 +429,10 @@ public class SurveyService {
                     """, new MapSqlParameterSource()
                     .addValue("childRef", childRef)
                     .addValue("surveyNo", blankToNull(parcel.surveyNo()))
-                    .addValue("north", blankToNull(parcel.boundaryNorth()))
-                    .addValue("south", blankToNull(parcel.boundarySouth()))
-                    .addValue("east", blankToNull(parcel.boundaryEast()))
-                    .addValue("west", blankToNull(parcel.boundaryWest()))
+                    .addValue("north", pii.protect(blankToNull(parcel.boundaryNorth())))
+                    .addValue("south", pii.protect(blankToNull(parcel.boundarySouth())))
+                    .addValue("east", pii.protect(blankToNull(parcel.boundaryEast())))
+                    .addValue("west", pii.protect(blankToNull(parcel.boundaryWest())))
                     .addValue("extent", parcel.extentValue())
                     .addValue("extentUnit", parcel.extentUnit() != null ? parcel.extentUnit()
                             : ctx.property().get("extent_unit"))
@@ -447,7 +453,7 @@ public class SurveyService {
                             VALUES (:propertyId, :name, :share, 'REGISTRATION', :txnId, current_date)
                             """, new MapSqlParameterSource()
                             .addValue("propertyId", childPropertyId)
-                            .addValue("name", owner.name())
+                            .addValue("name", pii.protect(owner.name()))
                             .addValue("share", owner.sharePct())
                             .addValue("txnId", ctx.id()));
                 }
@@ -590,10 +596,10 @@ public class SurveyService {
                 .addValue("id", propertyId)
                 .addValue("extent", req.measuredExtent())
                 .addValue("unit", measuredUnit)
-                .addValue("north", blankToNull(req.boundaryNorth()))
-                .addValue("south", blankToNull(req.boundarySouth()))
-                .addValue("east", blankToNull(req.boundaryEast()))
-                .addValue("west", blankToNull(req.boundaryWest()));
+                .addValue("north", pii.protect(blankToNull(req.boundaryNorth())))
+                .addValue("south", pii.protect(blankToNull(req.boundarySouth())))
+                .addValue("east", pii.protect(blankToNull(req.boundaryEast())))
+                .addValue("west", pii.protect(blankToNull(req.boundaryWest())));
         jdbc.update("""
                 UPDATE core.property SET extent_value = :extent, extent_unit = :unit,
                        boundary_north = coalesce(:north, boundary_north),
@@ -646,10 +652,10 @@ public class SurveyService {
                     .addValue("subdivisionNo", blankToNull(parcel.officialSubdivisionNo()))
                     .addValue("extent", parcel.extentValue())
                     .addValue("unit", unit)
-                    .addValue("north", parcel.boundaryNorth().trim())
-                    .addValue("south", parcel.boundarySouth().trim())
-                    .addValue("east", parcel.boundaryEast().trim())
-                    .addValue("west", parcel.boundaryWest().trim());
+                    .addValue("north", pii.protect(parcel.boundaryNorth().trim()))
+                    .addValue("south", pii.protect(parcel.boundarySouth().trim()))
+                    .addValue("east", pii.protect(parcel.boundaryEast().trim()))
+                    .addValue("west", pii.protect(parcel.boundaryWest().trim()));
             jdbc.update("""
                     INSERT INTO survey.resulting_parcel (submission_id, seq, extent_value, extent_unit,
                         intended_owner_mapping, child_property_id, child_token_id, official_subdivision_no,

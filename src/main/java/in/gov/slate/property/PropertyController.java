@@ -12,6 +12,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import in.gov.slate.chain.PropertyIntegrityService;
 import in.gov.slate.common.IdempotencyService;
 import jakarta.validation.Valid;
 
@@ -21,10 +22,13 @@ public class PropertyController {
 
     private final PropertyService properties;
     private final IdempotencyService idempotency;
+    private final PropertyIntegrityService integrity;
 
-    public PropertyController(PropertyService properties, IdempotencyService idempotency) {
+    public PropertyController(PropertyService properties, IdempotencyService idempotency,
+                              PropertyIntegrityService integrity) {
         this.properties = properties;
         this.idempotency = idempotency;
+        this.integrity = integrity;
     }
 
     @PostMapping
@@ -42,6 +46,11 @@ public class PropertyController {
     @GetMapping({"/{propertyRef}", "/ref/{propertyRef}"})
     public Map<String, Object> get(@PathVariable String propertyRef) {
         return properties.get(propertyRef);
+    }
+
+    @GetMapping("/{propertyRef}/integrity")
+    public Map<String, Object> integrity(@PathVariable String propertyRef) {
+        return integrity.verifyPropertyByRef(propertyRef);
     }
 
     @GetMapping

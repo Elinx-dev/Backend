@@ -43,6 +43,12 @@ public class RevenueService {
     private final AuditService audit;
     private final ObjectMapper mapper;
     private final TokenService tokens;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public RevenueService(NamedParameterJdbcTemplate jdbc, TransactionRepository repository, WorkflowEngine workflow,
                           RevenueConnector connector, AuditService audit, ObjectMapper mapper, TokenService tokens) {
@@ -104,13 +110,13 @@ public class RevenueService {
         out.put("objections", jdbc.queryForList(
                 "SELECT * FROM revenue.objection WHERE mutation_id = :id ORDER BY id",
                 new MapSqlParameterSource("id", mutationId)));
-        out.put("currentRevenueState", jdbc.queryForList("""
+        out.put("currentRevenueState", pii.revealRows(jdbc.queryForList("""
                 SELECT * FROM revenue.current_state WHERE property_id = :propertyId
                  ORDER BY fetched_at DESC LIMIT 1
-                """, new MapSqlParameterSource("propertyId", out.get("property_id"))));
-        out.put("approvedRecord", jdbc.queryForList(
+                """, new MapSqlParameterSource("propertyId", out.get("property_id")))));
+        out.put("approvedRecord", pii.revealRows(jdbc.queryForList(
                 "SELECT * FROM revenue.approved_record WHERE mutation_id = :id",
-                new MapSqlParameterSource("id", mutationId)));
+                new MapSqlParameterSource("id", mutationId))));
         return out;
     }
 
@@ -268,7 +274,7 @@ public class RevenueService {
                     (SELECT proposed_owner_set FROM revenue.proposed_mutation WHERE id = :id), :sourceRef)
                 """, new MapSqlParameterSource()
                 .addValue("id", mutationId)
-                .addValue("recordNumber", pushed.revenueRecordRef())
+                .addValue("recordNumber", pii.protect(pushed.revenueRecordRef()))
                 .addValue("registerNumber", req.mutationRegisterNumber() != null ? req.mutationRegisterNumber()
                         : pushed.mutationNumber())
                 .addValue("userId", user.id())
@@ -308,7 +314,7 @@ public class RevenueService {
                     record_status, source_reference)
                 """ + revenueRows, new MapSqlParameterSource()
                 .addValue("id", mutationId)
-                .addValue("recordNumber", pushed.revenueRecordRef())
+                .addValue("recordNumber", pii.protect(pushed.revenueRecordRef()))
                 .addValue("landContext", RevenueLandContext.forLegacySnapshot(
                         ctx.property().get("land_type_code")), Types.VARCHAR)
                 .addValue("sourceRef", pushed.mutationNumber()));

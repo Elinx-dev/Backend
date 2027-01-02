@@ -28,6 +28,12 @@ public class VerificationService {
 
     private final NamedParameterJdbcTemplate jdbc;
     private final ObjectMapper mapper;
+    private in.gov.slate.common.PiiCrypto pii = new in.gov.slate.common.PiiCrypto("", "v1", "");
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPiiCrypto(in.gov.slate.common.PiiCrypto pii) {
+        this.pii = pii;
+    }
 
     public VerificationService(NamedParameterJdbcTemplate jdbc, ObjectMapper mapper) {
         this.jdbc = jdbc;
@@ -123,7 +129,7 @@ public class VerificationService {
         List<TokenService.Owner> owners = new ArrayList<>();
         for (Map<String, Object> row : rows) {
             Object share = row.get("share_pct");
-            owners.add(new TokenService.Owner((String) row.get("owner_name"),
+            owners.add(new TokenService.Owner(pii.reveal((String) row.get("owner_name")),
                     share == null ? null : new BigDecimal(share.toString())));
         }
         return owners;
